@@ -15,7 +15,7 @@ Four documented/public-contract acquisition surfaces cover clean Markdown, PDF-t
 
 ```sh
 # URL → clean Markdown
-curl -L https://md.replynodes.com/example.com/
+curl -L -H "X-Format: markdown" https://md.replynodes.com/example.com/
 
 # Domain → brand data
 curl -L https://brand.replynodes.com/github.com
